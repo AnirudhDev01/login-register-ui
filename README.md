@@ -14,4 +14,11 @@ Frontend authentication UI using HTML, CSS, JavaScript, and Bootstrap.
 - JavaScript
 - Bootstrap
 
+## Screenshots
+### Login Page
+![Login Page](screenshots/login.png)
+
+### Register Page
+![Register Page](screenshots/register.png)
+
 ⚠️ Frontend only (no backend)
