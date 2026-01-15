@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register - UI</title>
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <section class="py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4 mx-auto">
+            <h2 class="text-center">Register</h2>
+            <div class="card">
+              <div class="card-body">
+                <form id="registerForm">
+                  <div class="mb-3">
+                    <div class="mb-3">
+                      <label for="email">Full Name</label>
+                      <input
+                        type="text"
+                        name="name"
+                        id="name"
+                        class="form-control my-input"
+                      />
+                      <span id="nameError" class="error"></span>
+                    </div>
+                  </div>
+                  <div class="mb-3">
+                    <label for="email">Email</label>
+                    <input
+                      type="email"
+                      name="email"
+                      id="email"
+                      class="form-control my-input"
+                    />
+                    <span id="emailError" class="error"></span>
+                  </div>
+                  <div class="mb-3">
+                    <label for="password">Password</label>
+                    <input
+                      type="password"
+                      name="password"
+                      id="password"
+                      class="form-control my-input"
+                    />
+                    <span id="passwordError" class="error"></span>
+                  </div>
+                  <div class="mb-3">
+                    <label for="cpassword">Confirm Password</label>
+                    <input
+                      type="password"
+                      name="cpassword"
+                      id="cpassword"
+                      class="form-control my-input"
+                    />
+                    <span id="cpasswordError" class="error"></span>
+                  </div>
+                  <div class="mb-3">
+                    <button type="submit" class="btn btn-light w-100">
+                      Register
+                    </button>
+                    <p class="text-center mt-2">
+                      <a href="index.html" class="text-center"
+                        >Already have an account? Login!</a
+                      >
+                    </p>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bootstrap JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+  <!-- Custom JS -->
+  <script src="js/register.js"></script>
+</html>
