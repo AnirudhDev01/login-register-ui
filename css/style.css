@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: #383838;
+    color: #fff;
+}
+.card{
+    background: #636363;
+color: #fff;
+}
+a{
+    color: #fff;
+}
+.my-input{
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #fff;
+    color: #fff ;
+}
+.my-input:focus, .my-input:active{
+    background: transparent;
+    outline: none;
+    border: none;
+    color: #fff;
+}
+.error{
+    color: red;
+}
